@@ -1,5 +1,5 @@
 {
-  "name": "dashboard",
+  "name": "@devroots/dashboard",
   "private": true,
   "type": "module",
   "imports": {

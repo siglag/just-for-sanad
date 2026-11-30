@@ -1,5 +1,5 @@
 {
-  "name": "landing",
+  "name": "@devroots/landing",
   "private": true,
   "type": "module",
   "imports": {
