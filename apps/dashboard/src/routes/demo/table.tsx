@@ -8,7 +8,7 @@ import {
   getSortedRowModel,
   sortingFns,
   useReactTable,
-} from '@tanstack/react-table'
+} from '@tanstack/react-table/legacy'
 import { compareItems, rankItem } from '@tanstack/match-sorter-utils'
 
 import { makeData } from '#/data/demo-table-data'
