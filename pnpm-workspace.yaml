@@ -1,6 +1,9 @@
+nodeLinker: hoisted
 packages:
   - "apps/*"
   - "packages/*"
+overrides:
+  "@tanstack/query-core": "5.108.7"
 allowBuilds:
   "@google/genai": true
   core-js: true
