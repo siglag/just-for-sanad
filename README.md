@@ -16,11 +16,12 @@ This Turborepo includes the following packages and apps:
 
 ### Apps and Packages
 
-- `docs`: a vanilla [Vite](https://vite.dev) TypeScript app
-- `web`: another vanilla [Vite](https://vite.dev) TypeScript app
-- `@repo/ui`: a stub component and utility library shared by both `web` and `docs`
-- `@repo/eslint-config`: shared ESLint configuration
-- `@repo/typescript-config`: shared `tsconfig.json` files
+- `Dashboard`: a [Tanstack Start](https://tanstack.com/start/) TypeScript app
+- `Landing`: another [Tanstack Start](https://tanstack.com/start/) TypeScript app
+- `Backend`: a [NestJS](https://nestjs.com/) TypeScript app
+- `@devroots/ui`: a stub component and utility library shared by both `web` and `docs`
+- `@devroots/eslint-config`: shared ESLint configuration
+- `@devroots/typescript-config`: shared `tsconfig.json` files
 
 Each package and app is 100% [TypeScript](https://www.typescriptlang.org/).
 
