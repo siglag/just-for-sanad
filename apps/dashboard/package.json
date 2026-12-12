@@ -1,5 +1,5 @@
 {
-  "name": "dashbaord",
+  "name": "dashboard",
   "private": true,
   "type": "module",
   "imports": {
