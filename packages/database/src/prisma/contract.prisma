@@ -17,5 +17,5 @@ model Post {
   author    User     @relation(fields: [authorId], references: [id])
   authorId  Int
   createdAt TimestamptzString @default(now())
-  updatedAt temporal.UpdatedAtString
+  updatedAt temporal.UpdatedAt
 }
