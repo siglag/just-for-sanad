@@ -7,7 +7,7 @@ model User {
   name      String?
   posts     Post[]
   createdAt TimestamptzString @default(now())
-  updatedAt temporal.UpdatedAtString
+  updatedAt temporal.UpdatedAt
 }
 
 model Post {
