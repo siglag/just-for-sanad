@@ -3,8 +3,8 @@
   "projectName": "landing",
   "mode": "file-router",
   "typescript": true,
-  "packageManager": "pnpm",
-  "includeExamples": true,
+  "packageManager": "npm",
+  "includeExamples": false,
   "tailwind": true,
   "projectPreset": "default",
   "routerOnly": false,
@@ -16,7 +16,10 @@
   "framework": "react",
   "chosenAddOns": [
     "eslint",
-    "vercel",
-    "events"
+    "clerk",
+    "oRPC",
+    "t3env",
+    "tanstack-query",
+    "shadcn"
   ]
 }

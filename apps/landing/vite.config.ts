@@ -5,17 +5,13 @@ import { tanstackStart } from '@tanstack/react-start/plugin/vite'
 
 import viteReact from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
-import contentCollections from '@content-collections/vite'
 
 const config = defineConfig({
+  server: {
+    port: 5000,
+  },
   resolve: { tsconfigPaths: true },
-  plugins: [
-    devtools(),
-    contentCollections(),
-    tailwindcss(),
-    tanstackStart(),
-    viteReact(),
-  ],
+  plugins: [devtools(), tailwindcss(), tanstackStart(), viteReact()],
 })
 
 export default config
