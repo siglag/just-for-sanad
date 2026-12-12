@@ -1,10 +1,10 @@
 {
   "bundler": "vite",
-  "projectName": "dashboard",
+  "projectName": "dashbaord",
   "mode": "file-router",
   "typescript": true,
-  "packageManager": "pnpm",
-  "includeExamples": true,
+  "packageManager": "npm",
+  "includeExamples": false,
   "tailwind": true,
   "projectPreset": "default",
   "routerOnly": false,
@@ -16,16 +16,10 @@
   "framework": "react",
   "chosenAddOns": [
     "eslint",
-    "vercel",
     "clerk",
-    "compiler",
+    "oRPC",
     "shadcn",
-    "paraglide",
-    "form",
-    "tanstack-query",
-    "posthog",
-    "table",
     "t3env",
-    "events"
+    "tanstack-query"
   ]
 }
